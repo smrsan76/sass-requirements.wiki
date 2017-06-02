@@ -31,9 +31,9 @@ For example:
 ###### CSS output
 ```css
 #myDiv{
-  background: -webkit-radial-gradient(left,#39d5ff 5%, #5efca1) /* For Safari 5.1 to 6.0 */
-  background: -o-radial-gradient(left,#39d5ff 5%, #5efca1) /* For Opera 11.1 to 12.0 */
-  background: -moz-radial-gradient(left,#39d5ff 5%, #5efca1) /* For Firefox 3.6 to 15 */
-  background: radial-gradient(at left,#39d5ff 5%, #5efca1) /* Standard syntax */
+  background: -webkit-radial-gradient(left,#39d5ff 5%, #5efca1); /* For Safari 5.1 to 6.0 */
+  background: -o-radial-gradient(left,#39d5ff 5%, #5efca1); /* For Opera 11.1 to 12.0 */
+  background: -moz-radial-gradient(left,#39d5ff 5%, #5efca1); /* For Firefox 3.6 to 15 */
+  background: radial-gradient(at left,#39d5ff 5%, #5efca1); /* Standard syntax */
 }
 ```
