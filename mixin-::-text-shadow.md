@@ -12,7 +12,7 @@ To make a cross-browser `text-shadow`, use this mixin.
 There are two ways for using this mixin.
 
 #### Default usage
-The your value will be used.
+Your value will be used.
 For example:
 
 ###### SASS
