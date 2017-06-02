@@ -4,9 +4,10 @@ To make a cross-browser `border-radius`, use this mixin.
 ## How to use border-radius
 
 ### Parameters
-| Param | Usage | Optional | Default Val |
+| Param | Usage | Optional | Default Value |
 | --- | --- | --- | --- |
 | $val | The value of `border-radius` properties. | YES | `0.2rem` |
+| :---: | --- | :---: | :---: |
 
 ### Code
 For example:
