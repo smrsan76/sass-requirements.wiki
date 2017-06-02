@@ -1,4 +1,4 @@
-# Box-sizing Mixin
+# box-sizing Mixin
 To make a cross-browser `box-sizing`, use this mixin.
 ## How to use box-sizing
 ### Parameters
