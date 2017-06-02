@@ -6,8 +6,8 @@ To make `direction` properties shorter, use this mixin.
 ### Parameters
 | Param | Usage | Optional |
 | --- | --- | --- |
-| $mode | The mode of `border-[mode]` property. | YES |
-| $val | The value of `border-[mode]` property. | No |
+| $mode | The mode of `border-[mode]` property. | NO |
+| $val | The value of `border-[mode]` property. | YES |
 
 ### Modes of usage
 There are two ways for using this mixin.
