@@ -9,7 +9,7 @@ To make a cross-browser gradients with supple arguments, use this mixin.
 | $adjustment | Color and percentage adjustment for gradient | NO | No Default Value |
 | $dir | Direction of gradient | YES | `top` |
 | $default-bg | Default `background` property value | YES | "" |
-| $gradient-mode | Specifies the mode of gradient, such as `linear`, `radial` and etc. | YES | linear |
+| $gradient-mode | Specifies the mode of gradient, such as `linear`, `radial` and etc. | YES | 'linear' |
 
 ### Modes :: many ways to use it !!!
 There is a rule that says "If no value has set for an optional parameter, the default value will be used".
