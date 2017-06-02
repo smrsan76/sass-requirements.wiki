@@ -12,7 +12,7 @@ To make a cross-browser `box-shadow`, use this mixin.
 There are three ways for using this mixin.
 
 #### Default usage
-The your value will be used.
+Your value will be used.
 For example:
 
 ###### SASS
