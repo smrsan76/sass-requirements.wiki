@@ -11,7 +11,7 @@ To make a cross-browser gradients with supple arguments, use this mixin.
 | $default-bg | Default `background-color` property value | YES | "" |
 | $gradient-mode | Specifies the mode of gradient, such as `linear`, `radial` and etc. | YES | linear |
 
-### Modes many ways to use it !!!
+### Modes :: many ways to use it !!!
 There is a rule that says "If no value has set for an optional parameter, the default value will be used".
 Be careful and follow this rule.
 
