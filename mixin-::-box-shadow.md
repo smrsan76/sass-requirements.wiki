@@ -61,7 +61,7 @@ For example:
 
 #### Using with a declared string
 It's possible to put `"flat"` string in it's parameter to make a beautiful flat shadow.
-(The value of `$bshadow-flat-0_050cm` variable will be used.)
+(The value of `$bshadow-flat-0_050cm` variable will be used).
 For example:
 
 ###### SASS
@@ -78,8 +78,8 @@ For example:
 ###### CSS output
 ```css
 #myDiv{
-  -webkit-box-shadow: 0.050cm 0.050cm 0 rgba(0,0,0,0.2);
-  -moz-box-shadow: 0.050cm 0.050cm 0 rgba(0,0,0,0.2);
-  box-shadow: 0.050cm 0.050cm 0 rgba(0,0,0,0.2);
+  -webkit-box-shadow: 0.050cm 0.050cm 0 0 rgba(0,0,0,0.2);
+  -moz-box-shadow: 0.050cm 0.050cm 0 0 rgba(0,0,0,0.2);
+  box-shadow: 0.050cm 0.050cm 0 0 rgba(0,0,0,0.2);
 }
 ```
