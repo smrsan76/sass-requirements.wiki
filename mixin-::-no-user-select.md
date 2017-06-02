@@ -21,9 +21,9 @@ For example:
 ###### CSS output
 ```css
 #myDiv{
-  -webkit-user-select: none  /* Chrome all / Safari all */
-  -moz-user-select: none     /* Firefox all */
-  -ms-user-select: none      /* IE 10+ */
-  user-select: none          /* Likely future */
+  -webkit-user-select: none;  /* Chrome all / Safari all */
+  -moz-user-select: none;     /* Firefox all */
+  -ms-user-select: none;      /* IE 10+ */
+  user-select: none;          /* Likely future */
 }
 ```
