@@ -54,8 +54,6 @@ For example:
 ###### CSS output
 ```css
 #myDiv{
-  -webkit-text-shadow: 0.050cm 0.050cm 0 rgba(0,0,0,0.2);
-  -moz-text-shadow: 0.050cm 0.050cm 0 rgba(0,0,0,0.2);
   text-shadow: 0.050cm 0.050cm 0 rgba(0,0,0,0.2);
 }
 ```
